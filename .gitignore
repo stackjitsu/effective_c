@@ -1,0 +1,41 @@
+# Compiler outputs and preprocessor intermediates
+*.o
+*.a
+*.so
+*.dylib
+*.dll
+*.exe
+*.pdb
+*.ilk
+*.i
+*.out
+
+# Existing extensionless build outputs
+/hell
+/hello2
+/loop
+/precedence&associativity
+/sizeOf
+/web
+/colorNParse/main
+/c-scratch/cat2
+/c-scratch/filc
+/c-scratch/filccl
+/c-scratch/filctest
+/c-scratch/fillwithgcc
+/c-scratch/for
+/c-scratch/main3
+/c-scratch/main4
+/c-scratch/nullPtrDeref
+/c-scratch/nullPtrDerefFilc
+/c-scratch/outOfBonds
+/c-scratch/outOfBondsFilc
+/c-scratch/parserString
+/c-scratch/sayHello
+/c-scratch/stars
+/c-scratch/type
+/c-scratch/with
+/c-scratch/write
+
+# Separate nested Git checkout; handle as a submodule or dependency separately
+/colorNParse/libcolor/
